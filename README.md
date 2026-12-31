@@ -1,9 +1,5 @@
 # Fine-Tune With Less
 
-<!-- series -->
-*Project 18 of 20 in my NLP from scratch series. Previous: [BERT in Miniature](https://github.com/bhargav0823aus-rgb/bert-in-miniature) · next: [Choosing the Next Word](https://github.com/bhargav0823aus-rgb/choosing-the-next-word)*
-<!-- /series -->
-
 BERT has 110 million numbers. To teach it something new, the usual way is to adjust **all** of them. That takes time and memory, and you end up with a full copy of the model for every task.
 
 **LoRA** (low-rank adaptation) leaves the big model alone and learns a small correction beside it. This project builds LoRA from scratch and asks: how little can you train and still get a good result?
@@ -132,44 +128,3 @@ for layer in layers:
 - Aghajanyan, Zettlemoyer and Gupta, *Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning* (2020), for the idea that few directions are enough
 - Ben Zaken, Ravfogel and Goldberg, *BitFit* (2021), for training only the bias numbers
 - Devlin et al., *BERT* (2018), using Hugging Face's `bert-base-uncased`, and SST-2, Socher et al. (2013)
-
-<!-- series -->
-## The whole series
-
-<details>
-<summary>All 20 projects</summary>
-
-**Text basics**
-
-1. [Cleaning Messy Text](https://github.com/bhargav0823aus-rgb/cleaning-messy-text): tokeniser, sentence splitter, stemmer
-2. [Three Ways to Split Words](https://github.com/bhargav0823aus-rgb/three-ways-to-split-words): BPE, WordPiece, Unigram
-3. [Build a Search Engine](https://github.com/bhargav0823aus-rgb/build-a-search-engine): inverted index, TF-IDF, BM25
-4. [Fix My Spelling](https://github.com/bhargav0823aus-rgb/fix-my-spelling): edit distance, noisy channel
-5. [Predict the Next Word](https://github.com/bhargav0823aus-rgb/predict-the-next-word): n-grams, Kneser-Ney
-
-**Classic machine learning**
-
-6. [Is This Spam?](https://github.com/bhargav0823aus-rgb/is-this-spam): Naive Bayes
-7. [Good Review, Bad Review](https://github.com/bhargav0823aus-rgb/good-review-bad-review): logistic regression
-8. [Name That Word Type](https://github.com/bhargav0823aus-rgb/name-that-word-type): hidden Markov model, Viterbi
-9. [Find the Names](https://github.com/bhargav0823aus-rgb/find-the-names): conditional random field
-10. [How Sentences Fit Together](https://github.com/bhargav0823aus-rgb/how-sentences-fit-together): dependency parser
-11. [What Is This About?](https://github.com/bhargav0823aus-rgb/what-is-this-about): LDA topic model
-12. [The Short Version](https://github.com/bhargav0823aus-rgb/the-short-version): TextRank, ROUGE
-
-**Neural networks**
-
-13. [Tiny Autograd](https://github.com/bhargav0823aus-rgb/tiny-autograd): automatic differentiation
-14. [Networks With Memory](https://github.com/bhargav0823aus-rgb/networks-with-memory): RNN, GRU, LSTM
-15. [Reading With Filters](https://github.com/bhargav0823aus-rgb/reading-with-filters): convolutional network
-16. [Translate With Attention](https://github.com/bhargav0823aus-rgb/translate-with-attention): seq2seq with attention, BLEU
-
-**Modern language models**
-
-17. [BERT in Miniature](https://github.com/bhargav0823aus-rgb/bert-in-miniature): masked language model
-18. **Fine-Tune With Less**: LoRA (you are here)
-19. [Choosing the Next Word](https://github.com/bhargav0823aus-rgb/choosing-the-next-word): beam search, top-p, speculative decoding
-20. [Teach by Preference](https://github.com/bhargav0823aus-rgb/teach-by-preference): DPO
-
-</details>
-<!-- /series -->
