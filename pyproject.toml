@@ -1,0 +1,20 @@
+[project]
+name = "fine-tune-with-less"
+version = "0.1.0"
+description = "LoRA from scratch: teach BERT a new task by training less than 1% of its numbers"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "pyarrow", "matplotlib", "torch>=2.2", "transformers>=4.40"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,134 @@
+{
+  "train": 64099,
+  "check": 3250,
+  "test": 872,
+  "rounds": 2,
+  "runs": {
+    "frozen": {
+      "numbers_learned": 1538,
+      "share": 1e-05,
+      "accuracy": 0.8544,
+      "interval": [
+        0.8314,
+        0.8784
+      ],
+      "check": 0.8535,
+      "seconds": 77,
+      "file_mb": 0.01,
+      "gpu_memory_gb": 0.55
+    },
+    "bias": {
+      "numbers_learned": 104450,
+      "share": 0.00095,
+      "accuracy": 0.906,
+      "interval": [
+        0.8853,
+        0.9243
+      ],
+      "check": 0.8911,
+      "seconds": 158,
+      "file_mb": 0.44,
+      "gpu_memory_gb": 2.21
+    },
+    "lora r=1": {
+      "numbers_learned": 38402,
+      "share": 0.00035,
+      "accuracy": 0.9037,
+      "interval": [
+        0.8842,
+        0.9232
+      ],
+      "check": 0.8871,
+      "seconds": 199,
+      "file_mb": 0.17,
+      "gpu_memory_gb": 2.42
+    },
+    "lora r=2": {
+      "numbers_learned": 75266,
+      "share": 0.00069,
+      "accuracy": 0.9048,
+      "interval": [
+        0.8865,
+        0.9232
+      ],
+      "check": 0.888,
+      "seconds": 207,
+      "file_mb": 0.32,
+      "gpu_memory_gb": 2.42
+    },
+    "lora r=4": {
+      "numbers_learned": 148994,
+      "share": 0.00136,
+      "accuracy": 0.9151,
+      "interval": [
+        0.8968,
+        0.9335
+      ],
+      "check": 0.8929,
+      "seconds": 188,
+      "file_mb": 0.61,
+      "gpu_memory_gb": 2.42
+    },
+    "lora r=8": {
+      "numbers_learned": 296450,
+      "share": 0.0027,
+      "accuracy": 0.9048,
+      "interval": [
+        0.8853,
+        0.9243
+      ],
+      "check": 0.8923,
+      "seconds": 177,
+      "file_mb": 1.2,
+      "gpu_memory_gb": 2.42
+    },
+    "lora r=16": {
+      "numbers_learned": 591362,
+      "share": 0.00537,
+      "accuracy": 0.9083,
+      "interval": [
+        0.8888,
+        0.9266
+      ],
+      "check": 0.9009,
+      "seconds": 182,
+      "file_mb": 2.38,
+      "gpu_memory_gb": 2.43
+    },
+    "lora r=32": {
+      "numbers_learned": 1181186,
+      "share": 0.01067,
+      "accuracy": 0.9163,
+      "interval": [
+        0.8979,
+        0.9335
+      ],
+      "check": 0.8966,
+      "seconds": 182,
+      "file_mb": 4.74,
+      "gpu_memory_gb": 2.44
+    },
+    "full": {
+      "numbers_learned": 109483778,
+      "share": 1.0,
+      "accuracy": 0.9278,
+      "interval": [
+        0.9094,
+        0.9438
+      ],
+      "check": 0.9166,
+      "seconds": 245,
+      "file_mb": 437.99,
+      "gpu_memory_gb": 4.13
+    }
+  },
+  "full_training_change": {
+    "1": 0.1415,
+    "2": 0.2029,
+    "4": 0.2777,
+    "8": 0.3603,
+    "16": 0.46,
+    "32": 0.575,
+    "64": 0.7017
+  }
+}
