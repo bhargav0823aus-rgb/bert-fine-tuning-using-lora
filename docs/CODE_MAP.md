@@ -1,4 +1,4 @@
-# Code map: Fine-Tune With Less
+# Code map: BERT Fine-Tuning Using LoRA
 
 Every file, class, method and function in this project: what it does, and why it is there.
 

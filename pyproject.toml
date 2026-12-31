@@ -1,5 +1,5 @@
 [project]
-name = "fine-tune-with-less"
+name = "bert-fine-tuning-using-lora"
 version = "0.1.0"
 description = "LoRA from scratch: teach BERT a new task by training less than 1% of its numbers"
 requires-python = ">=3.10"

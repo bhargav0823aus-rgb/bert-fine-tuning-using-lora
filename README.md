@@ -1,4 +1,4 @@
-# Fine-Tune With Less
+# BERT Fine-Tuning Using LoRA
 
 BERT has 110 million numbers. To teach it something new, the usual way is to adjust **all** of them. That takes time and memory, and you end up with a full copy of the model for every task.
 
@@ -157,7 +157,7 @@ for layer in layers:
 
 ## Limits
 
-- **Only LoRA is from scratch.** BERT itself comes from Hugging Face. I build a small one by hand in [BERT in Miniature](https://github.com/bhargav0823aus-rgb/bert-in-miniature).
+- **Only LoRA is from scratch.** BERT itself comes from Hugging Face. I build a small one by hand in [Mini BERT From Scratch](https://github.com/bhargav0823aus-rgb/mini-bert-from-scratch).
 - **One run for each method.** The learning rates are common choices that I did not tune, so each method might do a little better.
 - **One easy task.** Judging film reviews is a common test. A task further away from what BERT knows may need a higher rank.
 - **BERT is small by today's standards.** LoRA matters most for models with billions of numbers, where training everything does not fit on one graphics card.
